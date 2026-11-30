@@ -31,12 +31,12 @@ function render(managers,demo=false){const t=[],cards=[];let missing=[];cfg.fixt
 // Schedule-based status, using explicit ISO timestamps with Irish timezone offsets.
 // Set firstKickoffAt and fullTimeAt in fixtures.json for each round.
 function updateRoundStatus(){
- const start=Date.parse(cfg?.firstKickoffAt||'');
+ const start=Date.parse(cfg?.firstKickoffAt||cfg?.kickoffAt||'');
  const end=Date.parse(cfg?.fullTimeAt||'');
  const now=Date.now();
  const status=cfg?.archived?'FULL TIME':Number.isFinite(start)&&Number.isFinite(end)&&end>start
    ? (now<start?'UPCOMING':now<end?'LIVE':'FULL TIME')
-   : 'LIVE'; // Legacy fallback until round dates have been configured.
+   : 'UPCOMING'; // Missing dates must not incorrectly trigger LIVE.
  $('status').textContent=status;
  const pill=$('status').closest('.pill');
  if(pill){pill.dataset.roundStatus=status.toLowerCase().replace(' ','-');const dot=pill.querySelector('.dot');if(dot){dot.textContent=status==='FULL TIME'?'⚑':status==='UPCOMING'?'◷':'●';dot.setAttribute('aria-hidden','true');}}
