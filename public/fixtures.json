@@ -1,7 +1,7 @@
 {
   "title": "Deck The Haaland's Christmas Cup 2026",
-  "round": "Quarter Final",
-  "gameweek": 12,
+  "round": "Quarter Finals",
+  "gameweek": 13,
   "leagueId": 397375,
   "fixtures": [
     [
@@ -22,9 +22,5 @@
     ]
   ],
   "overrides": {},
-  "historicalScores": [],
-  "firstKickoffAt": "2026-11-27T20:00:00+00:00",
-  "fullTimeAt": "2026-11-30T13:00:00+00:00",
-  "id": "quarter-finals",
-  "archived": false
+  "historicalScores": []
 }
