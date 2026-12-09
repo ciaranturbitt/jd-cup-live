@@ -1,6 +1,13 @@
 {
-  "current": "quarter-finals",
+  "current": "semi-finals",
   "rounds": [
+    {
+      "id": "quarter-finals",
+      "name": "Quarter Finals",
+      "gameweek": 13,
+      "path": "/rounds/quarter-finals/",
+      "available": true
+    },
     {
       "id": "round-3",
       "name": "Round 3",
