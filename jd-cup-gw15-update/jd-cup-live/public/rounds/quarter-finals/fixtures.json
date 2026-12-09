@@ -1,0 +1,47 @@
+{
+  "title": "Deck The Haaland's Christmas Cup 2026",
+  "round": "Quarter Finals",
+  "gameweek": 13,
+  "leagueId": 397375,
+  "fixtures": [
+    [
+      "Nick Jackson",
+      "Aidan Quinn"
+    ],
+    [
+      "Peter Ramsey",
+      "Mick Lennox"
+    ],
+    [
+      "Ciaran Brady",
+      "Flash Jordan"
+    ],
+    [
+      "John Wall",
+      "Alastair Loney"
+    ]
+  ],
+  "overrides": {},
+  "historicalScores": [
+    [
+      56,
+      63
+    ],
+    [
+      34,
+      46
+    ],
+    [
+      53,
+      57
+    ],
+    [
+      34,
+      48
+    ]
+  ],
+  "firstKickoffAt": "2026-12-01T20:00:00+00:00",
+  "fullTimeAt": "2026-12-04T13:00:00+00:00",
+  "id": "quarter-finals",
+  "archived": true
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Deck The Haaland's Christmas Cup 2026",
+  "round": "Semi Finals",
+  "gameweek": 15,
+  "leagueId": 397375,
+  "fixtures": [
+    [
+      "Aidan Quinn",
+      "Mick Lennox"
+    ],
+    [
+      "Flash Jordan",
+      "Alastair Loney"
+    ]
+  ],
+  "overrides": {},
+  "historicalScores": [],
+  "firstKickoffAt": "2026-12-12T15:00:00+00:00",
+  "fullTimeAt": "2026-12-15T13:00:00+00:00",
+  "archived": false,
+  "id": "semi-finals"
+}
